@@ -1,0 +1,14 @@
+{
+  "mcp": {
+    "servers": {
+      "minepilot": {
+        "type": "local",
+        "command": [
+          "/home/brunotr/Projetos/CLAUDE/MinePilot/minepilot-mcp/node_modules/.bin/tsx",
+          "/home/brunotr/Projetos/CLAUDE/MinePilot/minepilot-mcp/src/index.ts"
+        ],
+        "codemode": false
+      }
+    }
+  }
+}

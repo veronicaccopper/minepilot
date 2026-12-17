@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "minepilot",
+	"version": "${version}",
+	"name": "MinePilot",
+	"description": "Autonomous local pathfinder, gatherer, crafter, and MCP bridge for Minecraft 1.21.1.",
+	"authors": [
+		"brunotr"
+	],
+	"license": "CC0-1.0",
+	"icon": "assets/minepilot/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"dev.minepilot.MinePilot"
+		],
+		"client": [
+			"dev.minepilot.client.MinePilotClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
